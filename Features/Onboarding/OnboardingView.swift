@@ -13,7 +13,7 @@ struct OnboardingView: View {
                     .frame(width: 260, height: 260)
                     .shadow(radius: 20)
                     .accessibilityLabel("App logo")
-
+//aydfgtuayvfiasbfjaoknfsdl
                 VStack(spacing: DS.Spacing.sm) {
                     Text("Witamy w Rick & Morty App")
                         .font(.system(.largeTitle, design: .rounded)).bold()
