@@ -6,7 +6,7 @@ struct AuthView: View {
     init(onSuccess: @escaping () -> Void) {
         _vm = StateObject(wrappedValue: AuthViewModel(onSuccess: onSuccess))
     }
-
+//qwrbqifhbakjsfna
     var body: some View {
         ZStack {
             PortalBackground()
