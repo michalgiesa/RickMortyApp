@@ -1,7 +1,6 @@
 import SwiftUI
 import LocalAuthentication
 
-/// ViewModel ekranu logowania – zarządza loginem, FaceID oraz komunikatami.
 @MainActor
 final class AuthViewModel: ObservableObject {
     @Published var email = ""
