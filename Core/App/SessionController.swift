@@ -1,8 +1,6 @@
 import SwiftUI
 import LocalAuthentication
 
-/// Kontroler sesji użytkownika.
-/// Przechowuje flagę onboarding i token sesji (w Keychain) oraz zapewnia metody restore/save/logout.
 @MainActor
 final class SessionController {
     static let shared = SessionController()
