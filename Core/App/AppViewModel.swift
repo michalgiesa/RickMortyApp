@@ -4,7 +4,7 @@ import SwiftUI
 final class AppViewModel: ObservableObject {
     enum Route { case onboarding, auth, main }
     @Published var route: Route = .onboarding
-//sdfsdfsdfsfdfadf
+
     private let session: SessionController
 
     init(session: SessionController) {
