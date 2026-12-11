@@ -4,7 +4,7 @@ import LocalAuthentication
 @MainActor
 final class SessionController {
     static let shared = SessionController()
-    /// Flaga czy onboarding został ukończony (AppStorage → UserDefaults).
+
     @AppStorage("hasSeenOnboarding") var hasSeenOnboarding: Bool = false
     private let keychain = SecureStore(service: "com.michalgiesa.RickAndMortyApp")
 
